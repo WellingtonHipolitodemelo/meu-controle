@@ -1,0 +1,15 @@
+node_modules/
+.expo/
+dist/
+web-build/
+.git/
+tests/
+docs/
+*.apk
+*.aab
+.env
+.env.*
+npm-debug.log*
+.dependency-cache/
+.dependency-store/
+.npm-cache/

@@ -1,0 +1,23 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{userId}/finance/state {
+      function owner() {
+        return request.auth != null && request.auth.uid == userId;
+      }
+      function validRecord() {
+        let d = request.resource.data;
+        return d.keys().hasAll(['schema', 'revision', 'payload', 'updatedAt'])
+          && d.keys().hasOnly(['schema', 'revision', 'payload', 'updatedAt'])
+          && d.schema == 1 && d.revision is int
+          && d.payload is string && d.payload.size() <= 750000
+          && d.updatedAt == request.time;
+      }
+      allow get: if owner();
+      allow list, delete: if false;
+      allow create: if owner() && validRecord() && request.resource.data.revision == 1;
+      allow update: if owner() && validRecord()
+        && request.resource.data.revision == resource.data.revision + 1;
+    }
+  }
+}

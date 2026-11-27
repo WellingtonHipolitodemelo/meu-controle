@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "Meu Controle",
+    "slug": "meu-controle-financeiro",
+    "owner": "wellingtonhipolitos-team",
+    "extra": {
+      "eas": {
+        "projectId": "ffac38dc-4f9b-4fe7-bb66-11d43fc871d1"
+      }
+    },
+    "version": "2.9.1",
+    "orientation": "portrait",
+    "web": {
+      "lang": "pt-BR"
+    },
+    "userInterfaceStyle": "dark",
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Selecione fotos para anexar recibos às suas compras.",
+          "cameraPermission": "Use a câmera para fotografar recibos de compras.",
+          "microphonePermission": "Permita o microfone para registrar receitas e despesas por voz."
+        }
+      ],
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Permita o microfone para registrar receitas e despesas por voz.",
+          "speechRecognitionPermission": "Permita reconhecer sua fala para montar o registro financeiro.",
+          "androidSpeechServicePackages": [
+            "com.google.android.googlequicksearchbox",
+            "com.google.android.tts"
+          ]
+        }
+      ]
+    ],
+    "android": {
+      "package": "com.wellington.meucontrole"
+    }
+  }
+}
