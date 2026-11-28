@@ -17,8 +17,8 @@ A cotação é uma taxa de referência, sem atualização de mercado em tempo re
 
 ## Documentação
 
+- [Respostas e gráficos originais do Google Forms - PDF](Meu%20Controle%20%E2%80%94%20Pesquisa%20de%20avalia%C3%A7%C3%A3o.pdf)
 - [Respostas originais do Google Forms - CSV](Meu%20Controle%20%E2%80%94%20Pesquisa%20de%20avalia%C3%A7%C3%A3o.csv)
-- [Arquivo original baixado do Forms - ZIP](Meu%20Controle%20%E2%80%94%20Pesquisa%20de%20avalia%C3%A7%C3%A3o.csv.zip)
 - [APK Android final 2.9.2](apk/Meu_Controle_2.9.2.apk)
 
 - [Meu Controle — Word](docs/Meu%20Controle.docx)
