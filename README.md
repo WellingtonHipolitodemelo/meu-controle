@@ -1,13 +1,5 @@
 # Meu Controle
 
-## Avaliação dos usuários — arquivos para consulta
-
-**[Abrir a avaliação dos usuários](AVALIACAO_DOS_USUARIOS.md)** — relatório com as quatro respostas, médias, comentários, análise e gráficos.
-
-- [Respostas originais da pesquisa (CSV)](docs/evidencias/pesquisa-respostas-originais.csv)
-- [Capturas e dados da pesquisa](docs/evidencias/)
-
-
 Aplicativo de finanças pessoais para Android, desenvolvido por Wellington Hipolito de Melo para a disciplina ARA0089 — Programação para Dispositivos Móveis em Android, do curso de Análise e Desenvolvimento de Sistemas.
 
 O Meu Controle permite organizar receitas e despesas, consultar o saldo e o histórico, acompanhar metas e registrar gastos por foto de cupom ou voz. O acesso utiliza e-mail e senha pelo Firebase Authentication, com dados financeiros no Cloud Firestore separados por usuário.
@@ -24,6 +16,9 @@ O Meu Controle permite organizar receitas e despesas, consultar o saldo e o hist
 A cotação é uma taxa de referência, sem atualização de mercado em tempo real. As fotos dos cupons ficam no aparelho. O aplicativo exige internet para carregar e salvar os dados financeiros.
 
 ## Documentação
+
+- [Avaliação dos usuários - PDF separado](AVALIACAO_DOS_USUARIOS.pdf)
+- [APK Android final 2.9.2](apk/Meu_Controle_2.9.2.apk)
 
 - [Meu Controle — Word](docs/Meu%20Controle.docx)
 - [Meu Controle — PDF](docs/Meu%20Controle.pdf)

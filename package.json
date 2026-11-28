@@ -1,6 +1,6 @@
 {
   "name": "meu-controle-financeiro",
-  "version": "2.9.1",
+  "version": "2.9.2",
   "private": true,
   "main": "index.js",
   "scripts": {
