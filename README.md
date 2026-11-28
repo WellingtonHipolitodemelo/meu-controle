@@ -37,3 +37,7 @@ npm start
 Use um ambiente Expo compatível com a versão indicada em `package.json`. O reconhecimento nativo de voz requer o APK Android; no navegador, os pedidos podem ser digitados.
 
 Os testes automatizados podem ser executados com `npm test`. As licenças dos recursos do OCR estão em `assets/ocr`.
+
+## Configuração por ambiente
+
+A configuração Firebase é lida do `.env` local e das variáveis do EAS nos builds em nuvem. O `eas.json` não contém chaves. Consulte [configuração e substituição da chave publicada](docs/VARIAVEIS_FIREBASE.md). A substituição da chave no console é uma etapa separada da correção do código.

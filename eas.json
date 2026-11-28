@@ -10,15 +10,11 @@
         "buildType": "apk"
       },
       "autoIncrement": true,
-      "env": {
-        "EXPO_PUBLIC_FIREBASE_API_KEY": "AIzaSyCXZm7Gs35GA43ZhEU-Eg-ObZUVXE3iMh0",
-        "EXPO_PUBLIC_FIREBASE_AUTH_DOMAIN": "meu-controle-4a893.firebaseapp.com",
-        "EXPO_PUBLIC_FIREBASE_PROJECT_ID": "meu-controle-4a893",
-        "EXPO_PUBLIC_FIREBASE_APP_ID": "1:528530717312:web:9e66837c7db112e8b68465"
-      }
+      "environment": "preview"
     },
     "production": {
-      "autoIncrement": true
+      "autoIncrement": true,
+      "environment": "production"
     }
   }
 }
